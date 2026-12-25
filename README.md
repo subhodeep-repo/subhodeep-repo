@@ -64,6 +64,11 @@ Key features:
 - Generated STIX 2.1 threat intelligence objects.
 - Integrated intelligence feeds with MISP/TAXII 2.1.
 - Created Grafana dashboards for threat monitoring.
+- Developed a threat intelligence platform using Cowrie honeypot and Python.
+- Implemented IOC extraction, enrichment, risk scoring, and attacker profiling.
+- Used STIX 2.1, MISP, TAXII 2.1, and Grafana for threat intelligence sharing and visualization.
+  
+- **[View Project on GitHub](https://github.com/subhodeep-repo/CDAC---Project)**
 
 ### 2. OpenPLC & SCADAbr Industrial Automation Lab
 
